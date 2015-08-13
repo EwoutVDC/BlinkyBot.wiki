@@ -10,6 +10,10 @@ Intended features:
   - Updating/Removing of edited/deleted messages
   - Catching up with channel history after restart/disconnect
   - Auto-join newly created channels
+* Channel stats
+  - Most active user
+  - Most used words
+  - ... check nordicbots stats
 * Adding quotes
   - Allow users to add quotes
   - Get quotes by number
